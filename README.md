@@ -18,7 +18,7 @@ O simulador foi desenvolvido como requisito avaliativo para a disciplina de Arqu
 * `README.md`: Instruções gerais de configuração e execução do projeto.
 
 ## Requisitos de Sistema
-* [Inserir o ambiente aqui, por exemplo: Python 3.10 ou superior / Node.js v18 ou superior]
+* Python 3.10 ou superior 
 
 ## Como Executar
 
